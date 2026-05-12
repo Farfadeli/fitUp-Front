@@ -1,0 +1,175 @@
+* {
+    margin: 0;
+}
+
+@font-face {
+    font-family: 'Smythe';
+    src: url('../assets/font/Smythe.ttf');
+}
+
+@font-face {
+    font-family: 'Stalinist';
+    src: url('../assets/font/Stalinist.ttf');
+}
+
+html,
+body,
+#root,
+#App {
+    height: 100vh;
+    width: 100vw;
+    z-index: 0;
+}
+
+.bg-light {
+    background-color: #ffece3;
+}
+
+.bg-dark {
+    background-color: #1e293b;
+}
+
+.text-theme-light {
+    color: black
+}
+
+.text-theme-dark {
+    color: white
+}
+
+#Start-view-container{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 56px;
+}
+
+#title-start-page {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+}
+
+#title-start-page h1 {
+    font-size: 256px;
+    font-family: 'Smythe';
+    letter-spacing: 10px;
+}
+
+#title-start-page h2 {
+    font-size: 56px;
+    font-family: 'Stalinist';
+    width: 50%;
+    text-align: center;
+    font-weight: 400;
+}
+
+#switchThemeBtn{
+    position: absolute;
+    z-index: 1;
+    top: 5%;
+    width: 100px;
+    height: 48px;
+    right: 44px;
+}
+#switchThemeBtn .background-switch{
+    width: 48px;
+    height: 24px;
+    background-color: #FFFFFF;
+    border-radius: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+#switchThemeBtn .button-switch{
+    width: 28px;
+    height: 28px;
+    background-color: #c7c7c7;
+    border-radius: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+#switchThemeBtn .button-switch img{
+    width: 22px;
+}
+
+#Auth-Button{
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    gap: 32px;
+    align-items: center;
+    justify-content: center;
+}
+#Auth-Button button{
+    width: 33%;
+    font-family: 'Stalinist';
+    cursor: pointer;
+    min-width: fit-content;
+}
+#Auth-Button button:first-of-type{
+    background-color: #4e6dc9;
+    border: 1px solid #4e6dc9;
+    color: white;
+    padding: 24px;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 20px;
+}
+#Auth-Button button:last-of-type{
+    background-color: #051239;
+    border: 1px solid #051239;
+    color: white;
+    padding: 24px;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+#Auth-Button button:hover{
+    background: transparent;
+    color: black;
+    transition: .25s;
+}
+
+#switchThemeBtn-dark{
+    position: absolute;
+    z-index: 1;
+    top: 5%;
+    width: 100px;
+    height: 48px;
+    right: 44px;
+}
+#switchThemeBtndark .background-switch-dark{
+    width: 48px;
+    height: 24px;
+    background-color: #000000;
+    border-radius: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+#switchThemeBtn-dark .button-switch-dark{
+    width: 28px;
+    height: 28px;
+    background-color: #ffffff;
+    border-radius: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+#switchThemeBtn-dark .button-switch-dark img{
+    width: 22px;
+}
